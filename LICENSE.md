@@ -1,4 +1,4 @@
-# 
+# Premium MEV sniper bot add-ons for Mac OS | Turbo MEV sniper bot add-ons for PC Windows. Featuring slippage control and API integration — optimized for maximum performance on every platform.
 
 
 
